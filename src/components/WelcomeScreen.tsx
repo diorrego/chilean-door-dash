@@ -56,11 +56,11 @@ const WelcomeScreen = ({ onEnter }: WelcomeScreenProps) => {
           <div className="bg-muted/80 backdrop-blur border border-gold/20 rounded-2xl p-5 text-left relative">
             <div className="absolute -top-3 left-6 w-6 h-6 bg-muted/80 border-l border-t border-gold/20 rotate-45" />
             <p className="text-lg sm:text-xl font-semibold text-foreground mb-2">
-              🎩 Don Panchito dice:
+              🎩 Don Francisco dice:
             </p>
             <p className="text-muted-foreground leading-relaxed">
               "¡Queridísimos amigos de <span className="text-gold font-semibold">Quentli</span>! 
-              Los founders de <span className="text-gold font-semibold">Woku</span> les tienen preparado 
+              Los founders de <span className="text-gold font-semibold">woku</span> les tienen preparado
               un panorama increíble en Santiago de Chile. 
               ¡Detrás de cada puerta hay una aventura esperándolos!"
             </p>
