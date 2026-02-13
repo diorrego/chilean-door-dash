@@ -12,7 +12,7 @@ interface DoorRevealProps {
 const doorData = [
   {
     letter: "S",
-    name: "Sky — Alturas de Santiago",
+    name: "Sky — En las nubes",
     color: "from-door-sky to-blue-700",
     textColor: "text-door-sky",
     icon: Building2,
@@ -40,7 +40,7 @@ const doorData = [
   },
   {
     letter: "P",
-    name: "Popular — Bohemia Chilena",
+    name: "Popular — Para weones",
     color: "from-door-popular to-red-800",
     textColor: "text-door-popular",
     icon: Beer,
@@ -62,7 +62,7 @@ const doorData = [
   },
   {
     letter: "V",
-    name: "Viña — Experiencia Vinícola",
+    name: "Viña — Diablo",
     color: "from-door-vina to-purple-900",
     textColor: "text-door-vina",
     icon: Wine,
