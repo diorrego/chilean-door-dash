@@ -13,7 +13,7 @@ const doors = [
     borderColor: "border-door-sky",
     glowColor: "hsl(200 70% 50% / 0.4)",
     icon: Building2,
-    hint: "en las nubes",
+    hint: "En las nubes",
   },
   {
     letter: "P",
