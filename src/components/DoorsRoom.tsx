@@ -13,7 +13,7 @@ const doors = [
     borderColor: "border-door-sky",
     glowColor: "hsl(200 70% 50% / 0.4)",
     icon: Building2,
-    hint: "Alturas y vistas",
+    hint: "en las nubes",
   },
   {
     letter: "P",
@@ -22,7 +22,7 @@ const doors = [
     borderColor: "border-door-popular",
     glowColor: "hsl(0 75% 45% / 0.4)",
     icon: Beer,
-    hint: "Bohemia chilena",
+    hint: "Para weones",
   },
   {
     letter: "V",
@@ -31,7 +31,7 @@ const doors = [
     borderColor: "border-door-vina",
     glowColor: "hsl(280 50% 40% / 0.4)",
     icon: Wine,
-    hint: "Experiencia vinícola",
+    hint: "Diablo",
   },
 ];
 

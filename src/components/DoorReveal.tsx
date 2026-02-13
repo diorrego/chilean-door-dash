@@ -148,7 +148,7 @@ const DoorReveal = ({ doorIndex, onBack, onNavigate }: DoorRevealProps) => {
           className="bg-muted/60 backdrop-blur border border-gold/20 rounded-xl p-4 mb-6 w-full"
         >
           <p className="text-foreground">
-            🎩 <span className="font-semibold">Don Panchito:</span>{" "}
+            🎩 <span className="font-semibold">Don Francisco:</span>{" "}
             <span className="text-muted-foreground italic">"{door.hostQuote}"</span>
           </p>
         </motion.div>
